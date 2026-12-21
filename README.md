@@ -36,6 +36,14 @@ I am currently developing my Python and JavaScript skills and plan to keep build
 
 What I do well at this stage is use AI thoughtfully to help me build, test, and improve small solutions while I learn. That support lets me experiment more effectively than relying only on my current coding level, and each project also teaches me more about how the code works.
 
+## Work with me
+
+I am currently looking for companies and schools that want an automation system built around a real problem in their daily work.
+
+If your team spends too much time on repeated tasks, slow replies, manual documents, or disorganized follow-up, I would like to understand the problem first and then build a practical system that fits the way you already work.
+
+I am open to working with my first automation clients, especially organizations that are ready to invest in a solution that saves time and solves a clear problem. I will be honest about what I can build, what I am still learning, and what result we can reasonably aim for.
+
 ## Free introductory workshop
 
 Start with a free one-hour introductory workshop for your company or school.
