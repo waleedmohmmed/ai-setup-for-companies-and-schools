@@ -26,7 +26,15 @@ One general prompt rarely fits every department. I research and select specific 
 
 Examples include Skills prepared for lesson planning, administrative writing, customer replies, marketing drafts, meeting summaries, or document organization. Each Skill is matched to the task and the team using it.
 
+Some of the Skills I work with come from different websites and sources. I compare them, test what actually helps, and adapt them to the way I work. I am also learning to create Skills in my own way, shaped around real tasks instead of copied templates.
+
 I am also learning and developing AI automation, and I continue to improve the AI Skills I build along with my own professional skills. The aim is to turn repeated work into dependable systems, while keeping human review and account security in place.
+
+## Learning and development
+
+I am currently developing my Python and JavaScript skills and plan to keep building them over time. I am still learning Python, so I do not present myself as an expert in either language.
+
+What I do well at this stage is use AI thoughtfully to help me build, test, and improve small solutions while I learn. That support lets me experiment more effectively than relying only on my current coding level, and each project also teaches me more about how the code works.
 
 ## Free introductory workshop
 
