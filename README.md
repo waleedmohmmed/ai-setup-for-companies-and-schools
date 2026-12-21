@@ -19,6 +19,7 @@ I help your team choose suitable AI tools, set up simple workflows, and follow s
 - **Account protection:** stronger passwords, two-factor authentication, safer access habits, and simple steps to reduce common account risks.
 - **Practical workflows:** repeatable ways to draft, summarize, plan, reply, and organize everyday work with AI support.
 - **Team training:** short, clear sessions that build confidence without technical jargon.
+- **AI video editing with custom style Skills:** I can match the style a client asks for using Skills prepared for that style, or create a distinctive style for an idea, whatever the request. I am currently learning manual editing, and my editing work today relies on AI.
 
 ## AI Skills and Automation
 
@@ -35,6 +36,8 @@ I am also learning and developing AI automation, and I continue to improve the A
 I am currently developing my Python and JavaScript skills and plan to keep building them over time. I am still learning Python, so I do not present myself as an expert in either language.
 
 What I do well at this stage is use AI thoughtfully to help me build, test, and improve small solutions while I learn. That support lets me experiment more effectively than relying only on my current coding level, and each project also teaches me more about how the code works.
+
+I am also trying to learn more about video editing. Manual editing is still new to me, so my current editing work relies on AI, supported by custom style Skills that help me match the look a client wants.
 
 ## Work with me
 
@@ -71,13 +74,13 @@ Alongside AI setup, I create professional visual content for companies and schoo
 
 - AI design for presentations, announcements, lessons, and campaigns
 - Animation and motion graphics that explain ideas clearly
-- Video editing, both AI-assisted and manual, for educational and business content
+- AI video editing with custom style Skills for educational and business content, matched to the style you ask for or built as a distinctive style for your idea
 
 This means your team can learn to use AI well and also present its work in a polished, professional way.
 
 ## About Waled
 
-I am a cybersecurity graduate based in the UAE, with additional work in AI design, animation, motion graphics, and video editing. My background helps me combine useful AI workflows with a careful approach to accounts and information.
+I am a cybersecurity graduate based in the UAE, with additional work in AI design, animation, and motion graphics. My background helps me combine useful AI workflows with a careful approach to accounts and information.
 
 Certificates include a Pearson BTEC Level 5 Higher National Diploma in Computing (Cyber Security) with Merit from Aldar Academy for Vocational Education, the 1 Million Prompters program from Dubai Future Foundation and Dubai Centre for Artificial Intelligence, and AI Fluency: Framework and Foundations from Claude Academy.
 
